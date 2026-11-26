@@ -1,7 +1,6 @@
-# codex 0.171.0
+# codex: installer template
 
-Install: `vibe install -g codex` (full coordinate: `org.vibevm.codex/codex@=0.171.0`).
-
-Platforms: Linux x86_64, Windows x86_64, macOS Intel x86_64, macOS Apple Silicon arm64.
-
-Check: `codex --version`. Remove: `vibe uninstall -g org.vibevm.codex/codex@=0.171.0`.
+Template revision: 0.0.2. Supported upstream version: 0.172.0.
+Use `vibe install -g codex` after registry publication.
+Only list releases with verified Linux x86_64, Windows x86_64, macOS Intel and macOS ARM64 inputs.
+This template revision admits exactly one supplier version and pins its four literal SHA-256 digests. Do not append another version to this revision; publish a new revision with verified digests, or introduce a per-version checksum source first.

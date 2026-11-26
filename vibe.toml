@@ -2,9 +2,18 @@
 name = "codex"
 group = "org.vibevm.codex"
 kind = "app"
-version = "0.171.0"
+version = "0.0.2"
+template = true
+format = "normal"
 [application]
 id = "codex"
+
+
+[template.versions]
+kind = "list"
+
+[[template.versions.item]]
+version = "0.172.0"
 
 [[installer_options]]
 id = "linux-x64-musl"
@@ -14,8 +23,8 @@ platform_name = "Linux"
 arch = "x86_64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-x86_64-unknown-linux-musl.tar.gz"
-sha256 = "01baa2e47809f8597be5b2f8abd4e4dfe3fb5bcb6e504c2fbaaad97056c15e8d"
+source = "https://github.com/openai/codex/releases/download/rust-v{version}/codex-x86_64-unknown-linux-musl.tar.gz"
+sha256 = "a2342a8f7f68f088be30620ccfe9cb84162c93a6b56177855961cda3ed6be392"
 [[installer_options.launchers]]
 id = "main"
 name = "codex"
@@ -34,8 +43,8 @@ platform_name = "macOS"
 arch = "x86_64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-x86_64-apple-darwin.tar.gz"
-sha256 = "6f9b1144ffaa64aa12bf30f312405b266b84c433bae9f070be10245762c7aa44"
+source = "https://github.com/openai/codex/releases/download/rust-v{version}/codex-x86_64-apple-darwin.tar.gz"
+sha256 = "10a0972a1535206305e7b0ce2b096ddb4253542b4ac1599265b2d0c0898d278a"
 [[installer_options.launchers]]
 id = "main"
 name = "codex"
@@ -54,8 +63,8 @@ platform_name = "Windows"
 arch = "x86_64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-x86_64-pc-windows-msvc.exe.tar.gz"
-sha256 = "4cfd8acd6dd74ccba36393c33b460907e907a8c19051e16a0d0a9783ae0246c5"
+source = "https://github.com/openai/codex/releases/download/rust-v{version}/codex-x86_64-pc-windows-msvc.exe.tar.gz"
+sha256 = "95400b6b3f43f32ebdef9f02b444cc3fe7a9a16d10ce7db1dd8df7a7f5d584a4"
 [[installer_options.launchers]]
 id = "main"
 name = "codex"
@@ -74,8 +83,8 @@ platform_name = "macOS"
 arch = "aarch64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-aarch64-apple-darwin.tar.gz"
-sha256 = "9414c8c967f110b11e8324c0cfa2b20f012094ef890110a561c92ee535a2681a"
+source = "https://github.com/openai/codex/releases/download/rust-v{version}/codex-aarch64-apple-darwin.tar.gz"
+sha256 = "bd121f8abd6b28b3fc476da04a348e25a83e89eda19d39107f68f8e966053092"
 [[installer_options.launchers]]
 id = "main"
 name = "Codex"
