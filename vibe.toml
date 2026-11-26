@@ -2,18 +2,9 @@
 name = "codex"
 group = "org.vibevm.codex"
 kind = "app"
-version = "0.0.1"
-template = true
-format = "normal"
+version = "0.171.0"
 [application]
 id = "codex"
-
-
-[template.versions]
-kind = "list"
-
-[[template.versions.item]]
-version = "0.171.0"
 
 [[installer_options]]
 id = "linux-x64-musl"
@@ -23,7 +14,7 @@ platform_name = "Linux"
 arch = "x86_64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/openai/codex/releases/download/rust-v{version}/codex-x86_64-unknown-linux-musl.tar.gz"
+source = "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-x86_64-unknown-linux-musl.tar.gz"
 sha256 = "01baa2e47809f8597be5b2f8abd4e4dfe3fb5bcb6e504c2fbaaad97056c15e8d"
 [[installer_options.launchers]]
 id = "main"
@@ -43,7 +34,7 @@ platform_name = "macOS"
 arch = "x86_64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/openai/codex/releases/download/rust-v{version}/codex-x86_64-apple-darwin.tar.gz"
+source = "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-x86_64-apple-darwin.tar.gz"
 sha256 = "6f9b1144ffaa64aa12bf30f312405b266b84c433bae9f070be10245762c7aa44"
 [[installer_options.launchers]]
 id = "main"
@@ -63,7 +54,7 @@ platform_name = "Windows"
 arch = "x86_64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/openai/codex/releases/download/rust-v{version}/codex-x86_64-pc-windows-msvc.exe.tar.gz"
+source = "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-x86_64-pc-windows-msvc.exe.tar.gz"
 sha256 = "4cfd8acd6dd74ccba36393c33b460907e907a8c19051e16a0d0a9783ae0246c5"
 [[installer_options.launchers]]
 id = "main"
@@ -83,7 +74,7 @@ platform_name = "macOS"
 arch = "aarch64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/openai/codex/releases/download/rust-v{version}/codex-aarch64-apple-darwin.tar.gz"
+source = "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-aarch64-apple-darwin.tar.gz"
 sha256 = "9414c8c967f110b11e8324c0cfa2b20f012094ef890110a561c92ee535a2681a"
 [[installer_options.launchers]]
 id = "main"
